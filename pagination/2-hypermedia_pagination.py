@@ -74,8 +74,8 @@ class Server:
         """Return pagination information with hypermedia metadata.
 
         Args:
-            page: The page number to retrieve. Defaults to 1.
-            page_size: The number of items per page. Defaults to 10.
+            page: page number to retrieve. Defaults to 1.
+            page_size: number of items per page. Defaults 10.
 
         Returns:
             A dictionary containing the page data and pagination metadata.
