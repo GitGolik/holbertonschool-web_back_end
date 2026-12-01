@@ -69,7 +69,7 @@ class Server:
 
         return dataset[start_index:end_index]
 
-        def get_hyper(
+            def get_hyper(
         self,
         page: int = 1,
         page_size: int = 10
@@ -77,8 +77,8 @@ class Server:
         """Return pagination information with hypermedia metadata.
 
         Args:
-            page: page number to retrieve. Defaults to 1.
-            page_size: number of items per page. Defaults 10.
+            page: The page number to retrieve. Defaults to 1.
+            page_size: The number of items per page. Defaults to 10.
 
         Returns:
             A dictionary containing the page data and pagination metadata.
