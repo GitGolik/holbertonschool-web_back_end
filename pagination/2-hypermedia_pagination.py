@@ -69,8 +69,11 @@ class Server:
 
         return dataset[start_index:end_index]
 
-    def get_hyper(self, page: int = 1,
-                  page_size: int = 10) -> Dict[str, Union[int, List[List], None]]:
+        def get_hyper(
+        self,
+        page: int = 1,
+        page_size: int = 10
+    ) -> Dict[str, Union[int, List[List], None]]:
         """Return pagination information with hypermedia metadata.
 
         Args:
